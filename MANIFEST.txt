@@ -1,0 +1,26 @@
+sha256  file
+89657e8c9f0b5b1b333dd2b2b401bfae936b3ee27dafd79510df76a8170ac479  The Ladder of Truncation A;  A Unified Criterion for Hard Truncation, Soft Truncation, and Meta-Truncation.pdf
+ebb98f5bbb92314c4ff63d9d28a2ec3a9e17c1c0ae0c8134cea671caa04251a0  The Ladder of Truncation B; The Paradigm of Algebraic Hard Truncation---From Hurwitz's Theorem to texorpdfstring{$G_2$}{G2} Rigid Anchoring.pdf
+ba569e7422b10e7078956bca759ade245dd8d96399b9e164ae8dda250ba162de  The Ladder of Truncation C;  Spectral Gap Preservation and Regularity Boundaries---Second-Order Convergence of Elliptic Operator Discretizations.pdf
+bb42b033cb3b8e60fbca1ba40f4e896b92940ecb8d00ece1dc4bc1ee04724411  The Ladder of Truncation D; An Introductory Anatomy of Geometric Soft Truncation---Explicit Construction of the Five-Configuration, Exact Volume Arithmetic, and Dimensional Fate.pdf
+b1fd8d4f72b9288fbbe6ea6de4072cc0aa77e69eab3c9cf1d15583454f7dabfe  The Ladder of Truncation E; Bookkeeping Recalculation of the Four-Dimensional Kakeya Combinatorial Ceiling.pdf
+256bc83dc2c329913e4a8949fbf20919c1b96d1aa902af99a10d28b8e0c6c8d7  The Ladder of Truncation F;  Meta-Truncation---The Non-Self-Bootstrapping of the Rule Ladder and the Three-Layer Rigid Architecture.pdf
+2af45b7e42556f5dc910db4e2bd7289d8e27142bfde499bec9ee2a4ef563b8cf  The Ladder of Truncation F2 - The Collapse of the Diagonal Closure Criterion and the Non-Self-Bootstrapping of the Rule Ladder.pdf
+5130f2604139eb4e0abe29a416bcd84fd1332d59c055605638f35f2c399cf07a  The Ladder of Truncation G; Categorical Unification---A Diagonalization Witness of Three Truncation Traditions in the Category of Sets.pdf
+de8086493f18a66099b6eb88f6e74e9d7d61c53934ee928abf5aff3bdb490e50  The Ladder of Truncation H; Residue as Boundary-Topological Effects of Truncation Points and Global Reconstruction of Hierarchical Chains.pdf
+a15e21b617f17efec1280944d52f83e662c6ecda5dffe8d3bb1a8074aaf895e5  The Ladder of Truncation I; Application Landscape and Open Boundaries---Cosmology, Origin of Life, Cryptography, and the Honest List.pdf
+90ee22e8c65b3b9135a02c23849422102b1510d7b63750d8cb4ae374580a724e  The Ladder of Truncation J;  Failure of Injectivity at the Budget Crossing---Three-Tiered Truncation Completion for Strings, the Planck Scale, and Cosmic Selection.pdf
+da0a78d7da99cac221451160bad529260ad5a62090ec5dceea841bab725617b2  The Ladder of Truncation K; Adjoint Construction of Coalescence and Splitting---Monads, Algebraic Characterization, and Universal Properties on the Category of Partitioned Networks.pdf
+bee3bf1335af000a585013f1363fce1978160849f980861975e6d68b0206094c  The Ladder of Truncation L; The Riemann Hypothesis as a Truncation Coordinate at the Number-Theoretic Layer.pdf
+e4d794be9d47687867e677e1af9d1a8f551f4a3b544dce3e13ff25072bb7a8e8  The Ladder of Truncation L1; Triangulated Realization of Cohomological Carriers---Euler-Factor Defect Chain Complex.pdf
+f1138cfa6e65eaac10b07720d03ecc5c7e86f62bbbd5de2d92701fa45f6a1a82  The Ladder of Truncation L2; Generation-Side Identity and Extension-Side Rupture---A Split Adjudication of the Member-Layer Criterion.pdf
+17709aee977572471df6c59de4d4d34f8ec56833c3928768eb6e5de09e17fa6c  The Ladder of Truncation L3; Zero-Reference Spectral Zeta Construction and the Weil Bridge---O-L3 Debt Decomposition and First-Layer Closure.pdf
+df4e7137cfd5bca3b34ea04054847649a359a4227bb6eabc152a8ba835828044  The Ladder of Truncation M; Conditional Bidirectional Theorem for Spectral Gap Closure and Singularity Formation.pdf
+c7e7d8273283b64b9fbeef6fd189afe3fdc549feffd6e7f0a7810f3aae5a6628  The Ladder of Truncation N; Sign Criterion for Coalescence Spectral Effects---Spectral Decomposition Theorem for Flow-Consistent Coalescence of Reversible Chain Flows.pdf
+a45a68a63f07cef762e2ab373bac6d0f1ffedc834fd232a828c0741b193efd59  The Ladder of Truncation O; The Certified Value of the Four-Dimensional Kakeya Second-Order Cauchy--Schwarz Bookkeeping Is Exactly Two.pdf
+65f88bd6da4c04cf001cc799106470eed81d4d9bf7daf8c68a79b9d85ec61426  The Ladder of Truncation O2 - Direction Counting at the Quaternion Arithmetic End.pdf
+3723b423e3149ff150dca7570e21c12b2a57eba4e376e94f82ca9132f092b755  The Ladder of Truncation P; Precision Loss of Coarse-Grained Readings---Spectral Leakage Theorems for Markov Chain Aggregation.pdf
+f7bfd9ea6a8ef5cf9972764a0b9db1aa7f40276f7b3735e6332a9672336d3642  The Ladder of Truncation Q; Perturbation Series as Truncation Coordinates---Spectral Relocation of Dyson Divergence and the Fiber Ledger.pdf
+6a02d56e6b41283053add20651ad10a4d7f8c100f7255df8fa1d7eb70cfd8b0a  The Ladder of Truncation R - The Material of Coordinates and the Mass of Death---Seven Exact Laws in the Instance--Predictor Model.pdf
+8bd69b54e9725ebd053c4c7619b6a77e70f5e3c2fec48e08767f1b9ed4c7f12b  The Ladder of Truncation R2 - Two Readings of Zero Sets on the Boolean Cube.pdf
+00dee4e18b70f4174d4f8cea0913565eafeaaa1a03dacd5e1fae4d657db0d641  The Ladder of Truncation S - The Interference Form of the Coarse-Graining Ledger, the Sharp Constant, and the Minimal-Plus Law of the Ladder.pdf
