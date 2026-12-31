@@ -1,4 +1,4 @@
-# QUESTIONS.md — thirteen open items mined from the Ladder of Truncation series (25 volumes)
+# QUESTIONS.md — eighteen open items mined from the Ladder of Truncation series (30 volumes)
 
 Source rule: every item below is lifted from a volume's **own** open-item section, and the
 restart condition is the volume's own, quoted or compressed without adding a claim. Tiering is by
@@ -6,7 +6,7 @@ attack surface — what a receipt would concretely look like — not by difficul
 Each item carries the **court** it is filed in and the reason, because the classification is part
 of the mining, not an afterthought.
 
-Counts: **13 math · 0 physics · 0 falsification**. The zero counts are structural: see README
+Counts: **18 math · 0 physics · 0 falsification**. The zero counts are structural: see README
 ("The classification rule").
 
 Reading rule for every entry: a number in these volumes is an arithmetic reading under stipulated
@@ -172,13 +172,65 @@ parameters, not a measurement. A number without its parameters is not a reading.
 
 ---
 
+### LT-14 (T) Non-orthogonal merge and the generalized Schur reduction — **math**
+- Locator: `T:§5.2 T-1`; `T:§7.2`.
+- The volume's own words: "When the three sectors are not orthogonal, G ≠ I and one must solve
+  Hx = λGx. Restart: give an exact generalized Schur reduction on the quotient by the radical and
+  prove that the least eigenvalue is still computable from the three principal compressions."
+- RECEIPT: an exact generalized Schur reduction on the quotient by the radical, with a proof that
+  the least generalized eigenvalue is recoverable from the three principal compressions; or an
+  explicit positive-definite Gram counterexample where a proposed reduction fails.
+- Certificate class: `Pi`; `Sigma` for finite exact matrix checks.
+- Why math: finite symmetric pencils and rational linear algebra; no interface with the world.
+
+### LT-15 (U) Equal-channel small coupling `μ = b` — **math**
+- Locator: `U:§7.2 U-1`.
+- The volume's own words: "when µ = b, D − µI has a zero eigenspace, S(λ, ε) diverges as λ → b,
+  and the above expansion cannot take a limit."
+- RECEIPT: the leading `ε`-order of the equal-channel degeneracy by a four-block Feshbach
+  elimination on `C = E_μ(A) ⊕ E^⊥` and `Z = E_μ(D) ⊕ F^⊥`, or an exact counterexample to a
+  proposed coefficient formula.
+- Certificate class: `Pi`. Why math: finite matrix perturbation with a singular endpoint.
+
+### LT-16 (V) Attainable domain and representable sets for general `n` — **math**
+- Locator: `V:§7.3 V-3`; `V:§6.4 Proposition 6.4`.
+- The volume's own words: "given `E ⊆ F_q^n`, whether a multilinear `f` with zero set `E` exists is
+  equivalent to solving a linear system with `2^n` unknown coefficients and `q^n` equations."
+- RECEIPT: a decision algorithm or full classification of representable zero sets for general
+  `n,q`, with an exact independent recount at `(n,q)=(3,3)` giving 6561 functions and 3280 distinct
+  representable zero sets.
+- Certificate class: `Pi` for the general decision; `Sigma` for the finite census.
+- Why math: a finite-field linear-feasibility and coding-theory object.
+
+### LT-17 (W) Non-field coefficients and Tor terms — **math**
+- Locator: `W:§7.2 W-1`.
+- The volume's own words: "If the coefficient ring is replaced by a general commutative ring R, the
+  E2 page can still be defined ... but the constant-diagram formula must be replaced by the
+  Künneth exact sequence, with a `Tor_1^R` term."
+- RECEIPT: the chain-complex diagram over `R`, the explicit `Tor_1^R(H_p(K),H_q(B))` computation,
+  and the interaction of the Tor term with `d2`; or a finite `R`-coefficient counterexample where
+  the field formula fails.
+- Certificate class: `Pi`. Why math: homology of finite chain complexes over a commutative ring.
+
+### LT-18 (X) Non-regular hypergraph tight-value boundary — **math**
+- Locator: `X:§6.1 X-5`.
+- The volume's own words: "Theorem 3.2 gives only the sandwich between `n/r` and `m/d_min`; the
+  exact fractional matching value of a non-regular hypergraph generally has no closed form and
+  requires an LP solve."
+- RECEIPT: an exact fractional vertex-cover value for registered non-regular 3-uniform
+  hypergraphs, a closed form or a proof that the sandwich is tight only on a stated subclass.
+- Certificate class: `Pi`; `Sigma` for exact rational LP readings.
+- Why math: a finite rational linear program on an explicit hypergraph.
+
+---
+
 ## What a reader should not conclude
 
-- That these thirteen are the series' full debt. They are the cells with a stateable receipt. The
+- That these eighteen are the series' full debt. They are the cells with a stateable receipt. The
   internal open items in F, G, K, L1, L2, L3, P, Q, O, O2 are either closure-shaped bookkeeping,
  乙 partial results, or benchmark-adjacent famous problems; a cell with no receipt candidate is a
   note, not a bounty.
 - That a `Sigma` receipt settles the surrounding thesis. A receipt is a row. The thesis is the
-  twenty-five volumes.
+  thirty volumes.
 - That the classification is the volumes' own. It is the mining's, made under the three courts'
   admission rules, and it is written down so that it can be attacked line by line.

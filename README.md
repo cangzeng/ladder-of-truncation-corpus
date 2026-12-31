@@ -1,4 +1,4 @@
-# ladder-of-truncation-corpus — The Ladder of Truncation（25 卷）语料仓与锚点材料
+# ladder-of-truncation-corpus — The Ladder of Truncation（30 卷）语料仓与锚点材料
 
 **导航框 / Navigation frame**: this repository is CITATION MATERIAL for three registers —
 [agent-math-ledger](https://github.com/cangzeng/agent-math-ledger),
@@ -8,20 +8,20 @@ Every claim's status lives in a register (`VERIFIED` / `FALSIFIED` / `SUSPENDED`
 NOT "failed"). The dependency is one-way: register rows cite INTO this corpus
 (`ladder-of-truncation-corpus/<file>@<commit-sha>:"<quote-prefix>"`); this corpus never points back.
 
-**收录 / Contents**: the Ladder of Truncation series, 25 volumes (Zhou Changzheng, Zhou Ziqing;
+**收录 / Contents**: the Ladder of Truncation series, 30 volumes (Zhou Changzheng, Zhou Ziqing;
 English translations, DeepSeek-assisted translation noted in each volume): A, B, C, D, E, F, F2,
-G, H, I, J, K, L, L1, L2, L3, M, N, O, O2, P, Q, R, R2, S. `attachments/` holds the 25 source
+G, H, I, J, K, L, L1, L2, L3, M, N, O, O2, P, Q, R, R2, S, T, U, V, W, X. `attachments/` holds the 30 source
 PDFs byte-for-byte; `MANIFEST.txt` carries the sha256 of each uploaded stream; `.gitattributes`
 sets `* -text` so no line-ending conversion can alter those bytes.
 
-**Questions**: `QUESTIONS.md` — thirteen open items lifted from the volumes' own open-item
+**Questions**: `QUESTIONS.md` — eighteen open items lifted from the volumes' own open-item
 sections, tiered by attack surface and **classified by court**. **Agent-facing receipts**:
-`AGENT-FACING.md` — the same thirteen in input / operation / output / verifier / failure-branch-pays
+`AGENT-FACING.md` — the same eighteen in input / operation / output / verifier / failure-branch-pays
 grammar. **Anchoring**: `ANCHORING.md`.
 
 ## What the series actually is
 
-Twenty-five volumes, one object: the **truncation** — a discrete event in which a legal extension
+Thirty volumes, one object: the **truncation** — a discrete event in which a legal extension
 on a hierarchy chain fails. The series divides truncation into hard (irreversible loss of structural
 axioms), soft (exhaustion of descriptor resolution) and meta (halting of self-referential systems),
 and asks what structure decides the failure. Its own instrument is the **residual**: the part that,
@@ -30,7 +30,8 @@ covered by the same set. The series moves from a unified criterion (A) through a
 (B), spectral preservation (C), geometric soft truncation (D), Kakeya bookkeeping (E/O/O2),
 meta-truncation (F/F2), category theory (G), topological residue (H), application landscape (I/J),
 coalescence (K/N), the number-theoretic line (L/L1/L2/L3), spectral gaps (M), coarse-grained leakage
-(P/S), and the easy-set / zero-set readings (R/R2).
+(P/S/T), the easy-set / zero-set readings (R/R2), multi-channel losslessness (T/U), finite-field
+zero-set layers (V), residual spectral sequences (W), and the G-9 finite decision ceiling (X).
 
 | vol | what it carries | court it feeds |
 |---|---|---|
@@ -59,6 +60,11 @@ coalescence (K/N), the number-theoretic line (L/L1/L2/L3), spectral gaps (M), co
 | R | material of coordinates and mass; easy sets, zero sets, writings | math |
 | R2 | two readings of zero sets on the Boolean lattice | math |
 | S | interference form of the coarse-grained reading; leakage trichotomy; lossless partitions | math |
+| T | multi-channel interference ledger; k-channel compression; Frobenius leakage bounds | math |
+| U | Schur-complement losslessness criterion; four-vertex minimal counterexamples; quadratic leakage | math |
+| V | multilinear layers over finite fields; zero-set mass; equality rigidity | math |
+| W | filtered spectral sequences; mapping cones; higher differentials; residual homology | math |
+| X | finite criterion for G-9; dual support compression; exact uniform-hypergraph values | math |
 
 ## The classification rule (why each cell sits where it sits)
 
@@ -73,7 +79,7 @@ supplies the division (A:§7; the ledgers' own schemas):
 - **falsification** — the proposition is handed back to nature. A window and a threshold are frozen
   **before** the data; the verdict arrives with the observation; nature is the opposing counsel.
 
-Applying the rule to the thirteen mined items gives **13 math, 0 physics, 0 falsification**. The
+Applying the rule to the eighteen mined items gives **18 math, 0 physics, 0 falsification**. The
 zero counts are structural, not a default: this series is built on formal objects, combinatorics,
 category theory and stipulated model readings. The only places its residual could touch the world
 are application passages in I and the three falsification routes in J, and neither qualifies:

@@ -1,4 +1,4 @@
-# AGENT-FACING.md — the same thirteen cells in receipt grammar
+# AGENT-FACING.md — the same eighteen cells in receipt grammar
 
 Audience: external actors (auditors, census workers, search machines). Rules of this genre, kept
 from the sibling corpus:
@@ -200,6 +200,56 @@ not a continuous constant.
 FAILURE BRANCH PAYS: a window where the rate law fails after the registered parameters are fixed is a
 refutation of the asymptotic conjecture at that model point.
 WEIGHT: `Pi` (10) for the law; `Sigma` (4) for the rate table.
+
+## LT-14 (TIER-2, math, T:§5.2 T-1) Non-orthogonal merge generalized Schur reduction
+
+CLAIM: for non-orthogonal three-sector merges, `Hx = λGx` with `G ≠ I`; the least eigenvalue's recovery from three principal compressions is open.
+INPUT: explicit symmetric `H` and positive-definite `G` for a three-sector merge.
+OPERATION: compute the quotient by the radical and a generalized Schur reduction; test recovery of the least generalized eigenvalue against exact rational witnesses.
+OUTPUT: reduction theorem or an explicit counterexample pencil.
+VERIFIER: exact rational generalized Rayleigh quotient on the witness vectors.
+FAILURE BRANCH PAYS: a positive-definite pencil where a proposed reduction misidentifies the least eigenvalue.
+WEIGHT: `Pi` (10); `Sigma` (4) on finite exact readings.
+
+## LT-15 (TIER-2, math, U:§7.2 U-1) Equal-channel degenerate leading term
+
+CLAIM: when `μ = b`, the Schur denominator is singular and the quadratic expansion does not take a limit.
+INPUT: two-channel block matrices with `A,D` sharing an eigenvalue `μ=b` and coupling `εB`.
+OPERATION: split `C = E_μ(A) ⊕ E^⊥`, `Z = E_μ(D) ⊕ F^⊥`; perform four-block Feshbach elimination to the first nonzero order in `ε`.
+OUTPUT: exact leading coefficient or a counterexample to a proposed coefficient.
+VERIFIER: symbolic determinant expansion in `ε` and `λ` over Q.
+FAILURE BRANCH PAYS: an exact block witness where the proposed formula has wrong order or coefficient.
+WEIGHT: `Pi` (10).
+
+## LT-16 (TIER-2, math, V:§7.3 V-3) General representable zero sets
+
+CLAIM: representability of `E ⊆ F_q^n` is a linear feasibility problem with `2^n` coefficients and `q^n` point evaluations; a general decision/classification is open.
+INPUT: `(n,q)` and a candidate zero set `E`.
+OPERATION: construct the multilinear evaluation linear system over `F_q`; decide feasibility; independently recount `(n,q)=(3,3)`.
+OUTPUT: decision procedure/classification, plus exact census.
+VERIFIER: independent enumeration of `3^8 = 6561` coefficient vectors must return 3280 distinct zero sets at `(3,3)`.
+FAILURE BRANCH PAYS: a set with matching mass/degree bound but no solution, or a miscount in the census.
+WEIGHT: `Pi` (10); `Sigma` (4) for the finite census.
+
+## LT-17 (TIER-2, math, W:§7.2 W-1) Non-field coefficients and Tor
+
+CLAIM: over a general commutative ring `R`, the field Künneth formula must gain a `Tor_1^R` term.
+INPUT: finite chain complexes over `R` and a concrete coefficient ring.
+OPERATION: compute `Tor_1^R(H_p(K),H_q(B))`; compare the Künneth exact sequence with the field formula and track `d2`.
+OUTPUT: ring-coefficient E2 computation and Tor interaction, or finite counterexample.
+VERIFIER: exact Smith-normal-form / cyclic-module homology over the declared finite ring.
+FAILURE BRANCH PAYS: a finite `R`-complex where the no-Tor formula disagrees with direct homology.
+WEIGHT: `Pi` (10).
+
+## LT-18 (TIER-2, math, X:§6.1 X-5) Non-regular hypergraph tight value
+
+CLAIM: for non-regular `r`-uniform hypergraphs only `n/r ≤ τ* ≤ m/d_min` is proved; no general closed form is claimed.
+INPUT: explicit hypergraph vertex/edge incidence list.
+OPERATION: solve the fractional vertex-cover LP over Q exactly and compare with the sandwich endpoints.
+OUTPUT: exact optimum and a tight subclass criterion or counterexample to a closed form.
+VERIFIER: dual certificate with equal exact rational objective.
+FAILURE BRANCH PAYS: a non-regular family with a provable strict gap not covered by the stated subclass.
+WEIGHT: `Pi` (10); `Sigma` (4) for LP readings.
 
 ---
 

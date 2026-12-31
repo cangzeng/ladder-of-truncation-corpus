@@ -14,7 +14,7 @@ Rules:
    (ten to twenty characters) survives and is greppable.
 3. **Cross-volume references carry the volume letter:** `R:LT-01`, `H:LT-06`, `S:LT-05`, `M:LT-13`.
    The letters are the series' own file labels (A, B, C, D, E, F, F2, G, H, I, J, K, L, L1, L2, L3,
-   M, N, O, O2, P, Q, R, R2, S), not this repository's ordering — a bare `LT-01` is ambiguous the
+   M, N, O, O2, P, Q, R, R2, S, T, U, V, W, X), not this repository's ordering — a bare `LT-01` is ambiguous the
    moment a second volume contributes one.
 4. **Two forms, one direction of strengthening.** The question anchor points at `QUESTIONS.md` /
    `AGENT-FACING.md`. A row may add a second, volume-level anchor of the form
